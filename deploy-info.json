@@ -1,0 +1,12 @@
+{
+  "artifactSha256": "c113d30b6870b98fb32f99e10a2a974539957a9fc91a226c72f773a88ed38cc4",
+  "buildId": "038",
+  "buildNumber": "038",
+  "deployedAt": "2026-06-30T22:45:43Z",
+  "deploymentId": "github-pages-prd-28480740357-1",
+  "environment": "prd",
+  "releaseVersion": "1.0.0",
+  "schemaVersion": 1,
+  "sourceCommit": "2e17332cd7c5c36fdb443dd7f1c25f40c9464536",
+  "verification": "verified"
+}

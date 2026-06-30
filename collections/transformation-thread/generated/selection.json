@@ -1,0 +1,62 @@
+{
+  "generated_by": "bin/rotate-transformation-thread",
+  "collection": "transformation-thread",
+  "selection_date": "2026-06-30",
+  "rotation_timezone": "America/New_York",
+  "active_slot": 2,
+  "week_of_month": 5,
+  "source_sha256": "81a0921ec8172821ace9c3ce43ae724867b1473aea28d167d8923542a1a776e5",
+  "visibleItems": [
+    {
+      "id": 2,
+      "slug": "tt-002",
+      "slot": 2,
+      "category": "A.I. Adoption",
+      "status": "Draft",
+      "dateFirstDisplayed": "2026-06-30",
+      "displayAfter": [],
+      "title_md": "items/002/title.md",
+      "excerpt_md": "items/002/excerpt.md",
+      "full_article_md": "items/002/full-article.md",
+      "title": "Start with the work, not the tool",
+      "title_html": "Start with the work, not the tool",
+      "excerpt": "Durable A.I. adoption begins with workflows, decisions, and pain points before selecting platforms.",
+      "excerpt_html": "Durable A.I. adoption begins with workflows, decisions, and pain points before selecting platforms.",
+      "url": "mailto:info@etalsolutions.tech?subject=Transformation%20Thread%20article%20request%20%5BTT-002%5D&body=Please%20send%20Transformation%20Thread%20article%20TT-002%3A%20Start%20with%20the%20work%2C%20not%20the%20tool"
+    },
+    {
+      "id": 9,
+      "slug": "tt-009",
+      "slot": 2,
+      "category": "Systems Thinking",
+      "status": "Draft",
+      "dateFirstDisplayed": "2026-06-30",
+      "displayAfter": [],
+      "title_md": "items/009/title.md",
+      "excerpt_md": "items/009/excerpt.md",
+      "full_article_md": "items/009/full-article.md",
+      "title": "Modernization Does Not Always Mean Replacement",
+      "title_html": "Modernization Does Not Always Mean Replacement",
+      "excerpt": "The first question in a modernization effort should not be what to replace. It should be what the current system knows, what it still does well, and where the friction actually lives.",
+      "excerpt_html": "The first question in a modernization effort should not be what to replace. It should be what the current system knows, what it still does well, and where the friction actually lives.",
+      "url": "mailto:info@etalsolutions.tech?subject=Transformation%20Thread%20article%20request%20%5BTT-009%5D&body=Please%20send%20Transformation%20Thread%20article%20TT-009%3A%20Modernization%20Does%20Not%20Always%20Mean%20Replacement"
+    },
+    {
+      "id": 3,
+      "slug": "tt-003",
+      "slot": 3,
+      "category": "Operating Model",
+      "status": "Draft",
+      "dateFirstDisplayed": "2026-06-30",
+      "displayAfter": [],
+      "title_md": "items/003/title.md",
+      "excerpt_md": "items/003/excerpt.md",
+      "full_article_md": "items/003/full-article.md",
+      "title": "The smallest useful transformation plan",
+      "title_html": "The smallest useful transformation plan",
+      "excerpt": "A simple planning pattern for moving from vague improvement goals to manageable technology-enabled changes.",
+      "excerpt_html": "A simple planning pattern for moving from vague improvement goals to manageable technology-enabled changes.",
+      "url": "mailto:info@etalsolutions.tech?subject=Transformation%20Thread%20article%20request%20%5BTT-003%5D&body=Please%20send%20Transformation%20Thread%20article%20TT-003%3A%20The%20smallest%20useful%20transformation%20plan"
+    }
+  ]
+}
